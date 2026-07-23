@@ -1,0 +1,146 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transform Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f4;
+    }
+
+    .box {
+      width: 150px;
+      height: 150px;
+      background: steelblue;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight:700;
+    }
+
+    /* Apply different transforms */
+    .scale:hover {
+      transform: scale(1.5);
+      transition: 0.5s;
+
+    }
+    .rotate:hover {
+      transform: rotate(180deg);
+      transition: 0.5s;
+    }
+    .skew:hover {
+      transform: skew(20deg, 10deg);
+      transition: 0.5s;
+
+    }
+    .translate:hover {
+      transform: translate(50px, 20px);
+      transition: all 0.5s ease-in-out;
+
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box scale">Scale</div>
+    <div class="box rotate">Rotate</div>
+    <div class="box skew">Skew</div>
+    <div class="box translate">Translate</div>
+  </div>
+</body>
+</html> -->
+
+
+
+                <!-- Transition -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transition Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f9f9f9;
+    }
+
+    .circle {
+      width: 100px;
+      height: 100px;
+      background: tomato;
+      border-radius: 5%;
+      transition: 0.5s; 
+    }
+
+    .circle:hover {
+      background: limegreen;
+      width: 150px;
+      height: 150px;
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="circle"></div>
+</body>
+</html>
+
+
+<!-- Combined example -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transform + Transition</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+
+    .box {
+      width: 120px;
+      height: 120px;
+      background: royalblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: all 0.8s ease-in-out; /* smooth all changes */
+    }
+
+    .box:hover {
+      background: tomato;
+      transform: translate(100px, -50px) rotate(180deg) scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">Hover Me</div>
+</body>
+</html> -->
